@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Sign-up</title>
+</head>
+<body>
+  <div class="box">
+
+    <img id="elCap"src="./imgs/ElCapitan.jpg" alt="El-Capitan">
+    <div id="left-bg-box">
+        
+      <img id="odinLogo" src="./imgs/odin-lined.png" alt="Odin Logo">
+      <h1 id="odin">ODIN</h1>
+    </div>
+  
+    <div id="right-bg">
+      <h1 id="not-real">
+        This is not a <em>real</em> service!
+      </h1>
+
+      <div class="form">
+        <h2>Let's do this!!!</h2>
+        <form action="">
+          <div>
+            <label for="f-name">First Name</label>
+            <input id="f-name" name="firstName" type="text">
+          </div>
+
+          <div>
+            <label for="l-name">Last Name</label>
+            <input id="l-name" name="lastName" type="text">
+          </div>
+
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="userEmail" type="email">
+          </div>
+
+          <div>
+            <label for="phonNum">Phone Number</label>
+            <input id="phonNum" name="UserTel" type="tel">
+          </div>
+
+          <div>
+            <label for="password">Password</label>
+            <input id="password" name="userPassword" type="password" pattern=".{6,}">
+            <p>Six or more letters.</p>
+          </div>
+
+          
+          <div>
+            <label for="conPassword">Confirm Password</label>
+            <input id="conPassword" name="userConPassword" type="password" pattern=".{6,}">
+          </div>
+
+          <div id="btn">
+            <button type="submit">Create Account</button>
+
+            <h3>Already have an account? <span class="login">Log in</span></h3>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>
+

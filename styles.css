@@ -1,0 +1,219 @@
+@import "modern-normalize";
+
+body {
+  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+
+:root {
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, figure, p, ol, ul {
+  margin: 0;
+}
+
+ol[role="list"], ul[role="list"] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+
+/* undo reset if use class article */
+/* .article :where(h1, h2, h3, h4, h5) {
+  all: revert;
+} */
+/* //////////////////////////////////////////////////////// */
+@font-face {
+  font-family: 'Norse';
+  src: url('./font/norse-webfont.woff') format('woff'),
+      url('./font/norse-webfont.woff2') format('woff2');
+
+  font-weight: normal;
+  font-style:normal;
+  font-display:swap;
+}
+
+* {
+  margin: 0;
+  font-family: 'Norse';
+  color: antiquewhite;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family:'Norse';
+  color:antiquewhite;
+}
+
+body {
+  background-color:rgb(164, 121, 207);
+}
+
+.box {
+  display: flex;
+}
+
+
+
+#elCap {
+  position:relative;
+  height: 100vh;
+  width: 50vh;
+  display: inline;
+  object-fit: fill;
+  flex-grow:0;
+}
+
+
+
+#left-bg-box {
+  position: absolute;
+  top: 25rem;
+
+  
+  background-color:rgba(14, 13, 13, 0.5);
+  width: 50vh;
+  height: 20vh;
+}
+
+#odinLogo {
+  position:relative;
+  top: 0.1rem;
+  left: 4rem;
+
+  width: 7rem;
+  display:inline;
+  
+}
+
+
+
+#odin {
+  position: relative;
+  color:aliceblue;
+  display: inline;
+
+  font-size: 10rem;
+  bottom:1rem;
+  left: 6rem;
+}
+
+#right-bg {
+  background: rgb(22, 25, 27);
+  flex-grow:1;
+  display: inline-block;
+  position: relative;
+  min-height: 100vh;
+}
+
+#right-bg > h1 {
+  top: 25%;
+  left: 44.5%;
+  position: absolute;
+}
+
+
+.form > h2 {
+  /* width: fit-content; */
+  padding-top: 3rem;
+  font-size: 50px;
+
+  
+}
+
+form {
+
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 5%;
+  padding-right: 20%;
+  justify-content: space-between;
+  gap:2rem;
+}
+
+form div {
+  flex-grow: 1;
+  flex-basis: 200px;
+}
+
+div {
+  display: inline;
+}
+
+input {
+  font-size: 30px;
+  color: rgb(35, 39, 114);
+  display: inline;
+  margin-top: 20px;
+  width: 160px;
+}
+
+input:invalid {
+  border: 3px solid red;
+  color: red;
+}
+/* 
+input:focus {
+  border: none;
+} */
+
+input[type="email"] {
+  width: 300px;
+}
+
+
+.form {
+  background-color: rgb(49, 64, 64);
+
+  
+  width: 100%;
+
+
+  position: absolute;
+  top: 30%;
+  padding-left: 10%;
+  padding-bottom: 5rem;
+
+  box-shadow: 1px 1px 50px 1px rgba(255, 245, 211, 0.5);
+}
+
+
+#btn {
+  position: absolute;
+  top: 110%;
+}
+
+#btn > button {
+  color:black;
+  padding: 10px 15px;
+}
+
+#btn > h3 {
+  margin-top:20px;
+}
+
+.login {
+  cursor: pointer;
+  color:darkgoldenrod;
+}
+
+input + p {
+  opacity: 0.8;
+  margin-left: 50px;
+  font-size: 10px;
+}
+
+input:invalid + p {
+  color:rgb(255, 160, 160);
+}
